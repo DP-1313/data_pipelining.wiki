@@ -1,5 +1,6 @@
 ## Abstract  
-> Deep Learning은 Super-Resolution(이하 SR) 분야에서 드라마틱한 성과를 보여왔다. 그러나 이러한 훈련방법들은 domain 혹은 task에 specific한 large-scale training set을 요구해왔다. 일반적으로 real-world의 case에서 
+> Deep Learning은 Super-Resolution(이하 SR) 분야에서 드라마틱한 성과를 보여왔다. 그러나 이러한 훈련방법들은 domain 혹은 task에 specific한 large-scale Low-Resolution(LR) to High-Resolution(HR) paired training set을 요구해왔다. 그러나 Real-world에 이러한 데이터 셋은 존재하지 않는다.   
+ 이 논문에서는 single image의 internal information에 집중하는 "Image-Specific CNN"을 제안한다. 제안된 method를 사용하면, external image dataset 없이, single image로부터 생성해낸 작은 규모의 데이터셋 만으로도 고해상도의 이미지를 생성해 낼 수 있다. Image-Specific CNN은 굉장히 가벼울 뿐만 아니라, Supervised method의 최신성능(SOTA, State-Of-The-Art)를 압도하는 성능을 낼 수 있다. 17년 기준으로, this is the first unsupervised CNN-based SR method.
  
 
 ## Introduction  
