@@ -1,5 +1,6 @@
 ## Abstract  
-> Deep Learning은 Super-Resolution(이하 SR) 분야에서 드라마틱한 성과를 보여왔다.  
+> Deep Learning은 Super-Resolution(이하 SR) 분야에서 드라마틱한 성과를 보여왔다. 그러나 이러한 훈련방법들은 domain 혹은 task에 specific한 large-scale training set을 요구해왔다. 일반적으로 real-world의 case에서 
+ 
 
 ## Introduction  
 > Single Image로 SR을 하는 작업은 deep learning based methods를 기반으로 큰 성능향상을 보여왔다.  
