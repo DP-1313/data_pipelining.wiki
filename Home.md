@@ -7,4 +7,7 @@ Welcome to the data_pipelining wiki!
 
 
 ### 회의록
-* 20200201 회의록
+* [20200201 회의록](https://github.com/DP-1313/data_pipelining/wiki/20200201-%ED%9A%8C%EC%9D%98%EB%A1%9D)  
+
+### Tech  
+* Task definition
