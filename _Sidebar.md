@@ -9,8 +9,7 @@
 <details>
   <summary>:telescope: <b>회의록</b></summary>
   <ul>
-    <code>팀 회고입니다.</code>
-    <li><<a href="https://github.com/Dp-1313/data_pipelining/wiki/meeting/20200201-회고">20200201 회의</a></li>
+    <li><a href="https://github.com/Dp-1313/data_pipelining/wiki/meeting/20200201-회고">20200201 회의</a></li>
   </ul>
 </details>
 
