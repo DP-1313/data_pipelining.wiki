@@ -22,7 +22,7 @@
 > 그림에서 x0가 훈련이미지이고, 한 단계씩 내려갈수록, r배씩(r>1) downsampling되는 방식을 취하고 있습니다. zssr과 기본적인 접근법은 유사함을 확인할 수 있습니다. 각 단계마다 Generator는 noise와 이전 단계에서 생성된 image를 input으로 **image generation**을 수행합니다. 같은 단계의 Discriminator는 downsampling된 GT와 생성된 image를 구분하도록 학습을 합니다. 예외적으로 가장 처음 단계에서만 noise를 이용하여 생성을 하게 됩니다.  
 
 ## Advantage  
-> 이렇게 학습하는게 대체 왜 좋을까요? 이러한 학습을 ***coarse-to-fine***이라고 하는데, coarse한 global한 특징에 집중을 하여 생성하게 되고 위로 갈수록 fine한 영역에 집중하여 생성하게 됩니다. 오른쪽의 effective patch size의 비중이 달라지면서 coarse-to-fine해진다는 느낌을 이해하면 좋겠습니다. 참고로 각 Generator는 training image를 외울 수 있기 때문에 적은 capacity를 갖도록 설계하였습니다.  
+> 이렇게 학습하는게 대체 왜 좋을까요? 이러한 학습을 ***coarse-to-fine***이라고 하는데, **coarse**한 *global**한 특징에 집중을 하여 생성하게 되고 위로 갈수록 **fine**한 영역에 집중하여 생성하게 됩니다. 오른쪽의 effective patch size의 비중이 달라지면서 coarse-to-fine해진다는 느낌을 이해하면 좋겠습니다. 참고로 각 Generator는 training image를 외울 수 있기 때문에 적은 capacity를 갖도록 설계하였습니다.  
 
 ## Training  
 > 학습방법 자체는 기존 GAN과 유사한데, Adversarial loss와 Reconstruct loss로 구성되어 있고, Adversarial loss로 WGAN-GP loss를 사용했습니다. WGAN loss는 아예 수학적으로 데이터 분포의 거리를 기존과는 다르게 재해석해버린 distance거리로 생각하시면 되는데, 요즘 딥러닝에서는 WGAN을 기본적으로 사용한다고 보시면 될 것 같습니다. 학습법 자체는 그다지 신기하지 않습니다.  
